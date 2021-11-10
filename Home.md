@@ -5,7 +5,7 @@ Run File
 
 * Enter Artist (or artists) you'd like the web to start at
 * Enter the "Depth" of the web, IE, how many artists we will check for collaborators. Having a depth of **n** does not mean that we will have **n** nodes, it means we will have _at least n_ nodes. We will have n + #collaborators of n nodes, but will end the search after n.
-* Enter "Filter" this means that all nodes with a degree BELOW this number will be removed, making for a cleaner looking, yet sparser network
+* Enter "Filter" this means that all nodes with a degree BELOW this number will be removed, making for a cleaner looking, yet sparser network. For example, with a Filter of 2, every artist that is not connected to 2 other artists OR has done 2 songs with another artist in the network will be removed.
 
 ***
 
