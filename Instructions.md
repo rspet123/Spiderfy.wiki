@@ -7,7 +7,6 @@ Run File
 
 I would recommend a depth of >100 for more obscure artists, and <100 for more popular artists, as more popular artists frequently have more collaborators. Running a web with a depth of 100 on Porter Robinson will take just a few seconds, but the same search on Kanye West can take up to a few minutes.
 Kanye West
-![Kanye West](https://ibb.co/X26Vny8/KanyeWeb.png)
-
+<a href="https://ibb.co/mDdSnv8"><img src="https://i.ibb.co/X26Vny8/KanyeWeb.png" alt="KanyeWeb" border="0" /></a>
 Porter Robinson
-![Porter Robinson](https://ibb.co/xDjZ5g0/PorterWeb.png)
+<a href="https://ibb.co/xDjZ5g0"><img src="https://i.ibb.co/g3TYgWp/Porter-Web.png" alt="Porter-Web" border="0" /></a>
