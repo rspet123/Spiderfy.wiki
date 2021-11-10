@@ -4,3 +4,5 @@ Run File
 * Enter the "Depth" of the web, IE, how many artists we will check for collaborators. Having a depth of **n** does not mean that we will have **n** nodes, it means we will have _at least n_ nodes. We will have n + #collaborators of n nodes, but will end the search after n.
 
 ***
+
+I would recommend a depth of >100 for more obscure artists, and <100 for more popular artists, as more popular artists frequently have more collaborators. Running a web with a depth of 100 on Porter Robinson will take just a few seconds, but the same search on Kanye West can take up to a few minutes.
