@@ -1,3 +1,4 @@
+# Instructions
 Run File
 
 * Enter Artist you'd like the web to start at
@@ -9,12 +10,12 @@ I would recommend a depth of >100 for more obscure artists, and <100 for more po
 
 ***
 
-Kanye West
+## Kanye West
 <a href="https://ibb.co/mDdSnv8"><img src="https://i.ibb.co/X26Vny8/KanyeWeb.png" alt="KanyeWeb" border="0" /></a>
 
 ***
 
-Porter Robinson
+## Porter Robinson
 <a href="https://ibb.co/xDjZ5g0"><img src="https://i.ibb.co/g3TYgWp/Porter-Web.png" alt="Porter-Web" border="0" /></a>
 
 ***
