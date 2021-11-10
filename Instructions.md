@@ -22,4 +22,5 @@ I would recommend a depth of >100 for more obscure artists, and <100 for more po
 <a href="https://ibb.co/xDjZ5g0"><img src="https://i.ibb.co/g3TYgWp/Porter-Web.png" alt="Porter-Web" border="0" /></a>
 
 ***
-We 
+We can of course zoom in for a better look at our data
+<a href="https://ibb.co/dWW30cB"><img src="https://i.ibb.co/Gxx1vJ7/Zoom.png" alt="Zoom" border="0"></a>
